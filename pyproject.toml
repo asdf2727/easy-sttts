@@ -1,0 +1,30 @@
+[project]
+name = "easy-sttts"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "vampkat", email = "vampirekat26@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "numpy>=2.6.0",
+    "onnxruntime>=1.32.0",
+    "piper-tts>=1.9.3",
+    "pywhispercpp",
+    "silero-vad>=6.3",
+    "sounddevice>=0.5.6",
+    "soundfile>=0.14.0",
+    "soxr>=1.2.0",
+    "torch>=2.16.0",
+]
+
+[tool.uv.sources]
+pywhispercpp = { path = "packages/pywhispercpp" }
+
+[project.scripts]
+easy-sttts = "easy_sttts:main"
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"

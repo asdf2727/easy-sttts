@@ -1,0 +1,6 @@
+[submodule "deps/pywhispercpp"]
+	path = deps/pywhispercpp
+	url = git@github.com:absadiki/pywhispercpp.git
+[submodule "packages/pywhispercpp"]
+	path = packages/pywhispercpp
+	url = git@github.com:absadiki/pywhispercpp.git
